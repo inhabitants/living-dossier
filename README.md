@@ -103,6 +103,14 @@ Any other agent can follow the skills straight from the repo: point it at [`llms
 
 The skills are written in English and answer in your language: ask in Portuguese, Spanish or anything else, and the dossier comes out in that language. A finished dossier for a fictional patient lives in [`examples/`](examples/), in English and Portuguese.
 
+### A case: a Y lineage, read with YFull
+
+<a href="https://sapiensinteticos.b-cdn.net/videos/films/caso-yfull-en-bcfc46dd.mp4"><img src="site/img/case-yfull-en.webp" alt="Closing card of the YFull case film: YFull finds the lineage. AI tells the story." width="100%"></a>
+
+**[Watch the case, 78 seconds, sound on](https://sapiensinteticos.b-cdn.net/videos/films/caso-yfull-en-bcfc46dd.mp4)** · [in Portuguese on YouTube](https://www.youtube.com/watch?v=WLYpVJgjpe8)
+
+[YFull](https://www.yfull.com) reads the Y chromosome and places it on its public tree, the YTree. The result comes back as positions, quality stars and names like R-P312. Ask *"check my YFull result against my genome"*: the `dossier-genome` skill reads each position in your own CRAM or VCF, on your machine, and the agent turns the path into a story. From the root to R-P312 it's 34 branches and 2,301 mutations, and on branch R a boy from Mal'ta, Siberia, 24,000 years ago, shows up as a distant cousin. The sample in the film is fictional.
+
 ### Privacy
 
 - Your data stays in your folder. The plugin has no server and collects nothing.
@@ -209,6 +217,14 @@ Qualquer outro agente segue as skills direto do repositório: aponte pro [`llms.
 5. Leve o resumo de uma página na próxima consulta.
 
 As skills são escritas em inglês e respondem na sua língua: pede em português e o dossiê sai em português. Um dossiê pronto, de uma paciente fictícia, está em [`examples/`](examples/), em inglês e em português.
+
+### Um caso: a linhagem do Y, lida com o YFull
+
+<a href="https://www.youtube.com/watch?v=WLYpVJgjpe8"><img src="site/img/case-yfull-pt.webp" alt="Cartela final do filme do caso YFull: O YFull acha a linhagem. A IA conta a história." width="100%"></a>
+
+**[Assista ao caso no YouTube, 78 segundos, com som](https://www.youtube.com/watch?v=WLYpVJgjpe8)**
+
+O [YFull](https://www.yfull.com) lê o cromossomo Y e põe a amostra na árvore pública dele, a YTree. O resultado volta em posição, estrela de qualidade e nomes como R-P312. Peça *"confere meu resultado do YFull no meu genoma"*: a skill `dossier-genome` lê cada posição no seu próprio CRAM ou VCF, na sua máquina, e o agente transforma o caminho em história. Da raiz ao R-P312 são 34 ramos e 2.301 mutações, e no ramo R aparece um menino de Mal'ta, na Sibéria, de 24 mil anos atrás, como primo distante. A amostra do filme é fictícia.
 
 ### Privacidade
 
