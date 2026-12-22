@@ -1,6 +1,6 @@
 {
   "name": "living-dossier",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Organizes, synthesizes and structures your health information (lab results, genome, family history and home measurements) into a personal Markdown dossier, with questions ready for your doctor. It does not diagnose or recommend medication. Answers in your language.",
   "author": {
     "name": "Borderless",
