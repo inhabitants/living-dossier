@@ -64,3 +64,6 @@ living-dossier.zip
 !llms.txt
 !site/
 !site/**
+
+# Vocabulary allowlist requested by the check in scripts/check-vocabulary.mjs
+!scripts/vocabulary-allowlist.txt
