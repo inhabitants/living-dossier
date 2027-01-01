@@ -101,7 +101,7 @@ Any other agent can follow the skills straight from the repo: point it at [`llms
 4. DNA: ask *"analyze my genome"*. The `dossier-genome` skill handles consumer chips (23andMe, MyHeritage, Ancestry) and whole genomes (VCF and CRAM).
 5. Bring `Visit_Summary.md` to your next appointment.
 
-The skills are written in English and answer in your language: ask in Portuguese, Spanish or anything else, and the dossier comes out in that language. A finished dossier for a fictional patient lives in [`examples/`](examples/), in English and Portuguese.
+The skills are written in English and answer in your language: ask in Portuguese, Spanish or anything else, and the dossier comes out in that language. A finished dossier for a fictional patient lives in [`examples/`](examples/), in English, Portuguese and Spanish ([`examples/es/`](examples/es/)).
 
 ### A case: a Y lineage, read with YFull
 

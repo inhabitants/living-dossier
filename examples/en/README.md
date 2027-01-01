@@ -7,4 +7,4 @@
 
 **Fictional profile:** woman, 46, lives in Lisbon. Lab results from 2019 to 2025, a consumer genotyping chip, a mother with type 2 diabetes at 52, a father with high blood pressure since 60, a blood pressure monitor at home.
 
-A Portuguese version lives in [`../pt-BR/`](../pt-BR/).
+A Portuguese version lives in [`../pt-BR/`](../pt-BR/), and a Spanish version lives in [`../es/`](../es/).
