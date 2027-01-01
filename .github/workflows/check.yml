@@ -1,0 +1,52 @@
+name: Check
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 18
+
+      - name: Build the package and check its contents
+        run: |
+          node pack/pack.mjs --out "$RUNNER_TEMP/living-dossier.zip"
+          unzip -l "$RUNNER_TEMP/living-dossier.zip"
+          python3 - <<'PY'
+          import os
+          import zipfile
+
+          archive = os.path.join(os.environ["RUNNER_TEMP"], "living-dossier.zip")
+          names = set(zipfile.ZipFile(archive).namelist())
+          required = [
+              "living-dossier/SKILL.md",
+              "living-dossier/references/build.md",
+              "living-dossier/references/update.md",
+              "living-dossier/references/genome.md",
+          ]
+          missing = [name for name in required if name not in names]
+          if missing:
+              raise SystemExit("package missing: " + ", ".join(missing))
+          print("package contains the root SKILL.md and the build, update and genome references")
+          PY
+
+      - name: Check the genome shell scripts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+          for script in skills/dossier-genome/scripts/*.sh; do
+            bash -n "$script"
+          done
+          shellcheck skills/dossier-genome/scripts/*.sh
+
+      - name: Vocabulary check
+        run: node scripts/check-vocabulary.mjs
