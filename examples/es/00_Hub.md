@@ -4,7 +4,7 @@
 
 > **Datos ficticios.** Organización y síntesis para llevar al médico. El médico tiene la última palabra.
 
-## Panel rápido (Apr 2025)
+## Panel rápido (abr 2025)
 
 | Marcador | Valor (fecha) | Estado |
 |---|---|---|

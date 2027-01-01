@@ -17,6 +17,6 @@ Each file opens with its non-negotiable rules; the build and the update share th
 ## Next to this file
 
 - `templates/`: the six documents the build fills in.
-- `examples/`: the Hub and the Correlator of a fictional patient, in English and in Portuguese. That is the bar.
+- `examples/`: the Hub and the Correlator of a fictional patient, in English, Portuguese and Spanish. That is the bar.
 - `scripts/`: the bash scripts the genome uses with samtools and bcftools (Linux, macOS, or WSL on Windows). A consumer chip needs none of them.
 - `DISCLAIMER.md`: what this is not.

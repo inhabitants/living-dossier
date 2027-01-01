@@ -29,6 +29,6 @@ Qualquer melhoria é bem-vinda: skill nova, eixo novo no Correlator, script mais
 skills/                             one folder per skill · uma pasta por skill
 skills/dossier-genome/scripts/      bioinformatics scripts (bash) · scripts de bioinformática
 templates/                          the six document templates · modelos dos seis documentos
-examples/en, examples/pt-BR         fictional patient · paciente fictícia
+examples/en, pt-BR, es              fictional patient · paciente fictícia
 index.html, site/                   the project page (GitHub Pages) · a página do projeto
 ```

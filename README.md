@@ -216,7 +216,7 @@ Qualquer outro agente segue as skills direto do repositório: aponte pro [`llms.
 4. DNA: peça *"analisa meu genoma"*. A skill `dossier-genome` trata chip (23andMe, MyHeritage, Ancestry) e genoma completo (VCF e CRAM).
 5. Leve o resumo de uma página na próxima consulta.
 
-As skills são escritas em inglês e respondem na sua língua: pede em português e o dossiê sai em português. Um dossiê pronto, de uma paciente fictícia, está em [`examples/`](examples/), em inglês e em português.
+As skills são escritas em inglês e respondem na sua língua: pede em português e o dossiê sai em português. Um dossiê pronto, de uma paciente fictícia, está em [`examples/`](examples/), em inglês, português e espanhol ([`examples/es/`](examples/es/)).
 
 ### Um caso: a linhagem do Y, lida com o YFull
 
