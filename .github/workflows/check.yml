@@ -43,13 +43,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y shellcheck
-          bash -n skills/dossier-genome/scripts/*.sh
+          for script in skills/dossier-genome/scripts/*.sh; do
+            bash -n "$script"
+          done
           shellcheck skills/dossier-genome/scripts/*.sh
 
       - name: Vocabulary check
-        run: |
-          if [ -f scripts/check-vocabulary.mjs ]; then
-            node scripts/check-vocabulary.mjs
-          else
-            echo "scripts/check-vocabulary.mjs is not on this branch; the vocabulary check from #1 runs once that lands"
-          fi
+        run: node scripts/check-vocabulary.mjs
